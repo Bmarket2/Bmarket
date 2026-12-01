@@ -1,0 +1,49 @@
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/pubspec.lock.bak
+
+# IDE
+**/.idea/
+**/*.iml
+**/.vscode/
+
+# Android lokal dan file penandatanganan
+**/android/local.properties
+**/android/key.properties
+**/*.jks
+**/*.keystore
+
+# Rahasia dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+**/service_role*
+**/*service-role*
+
+# Backup lokal
+BMarket_Full/Bmarket_backups/
+BMarket_Full/bmarket_app_backup_20261129_045140/
+**/*.backup*.dart
+**/*.bak
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Semua variasi file backup dan sementara
+**/*.backup*
+**/*_backup_*
+**/*.tmp
+**/*.temp
+**/*.old
+**/*.orig
+
+# Semua file/folder yang mengandung nama backup
+**/*backup*
+**/*Backup*
+**/.gradle/
+**/.kotlin/
